@@ -16,7 +16,7 @@ export default async function Page({params}: {params: Promise<{ slug: string }>}
 
   Promise.resolve().then(async () => {
   try {
-    await fetch('http://localhost:3000/api/track-visitors', {
+    await fetch('https://shorty.admildo68.workers.dev/api/track-visitors', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ slug, country, city, ip, ua }),
