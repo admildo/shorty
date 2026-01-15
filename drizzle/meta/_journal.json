@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1767612482507,
+      "tag": "0000_lumpy_vin_gonzales",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1768328368029,
+      "tag": "0001_purple_krista_starr",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1768329185274,
+      "tag": "0002_fat_mister_sinister",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1768330723638,
+      "tag": "0003_flippant_justice",
+      "breakpoints": true
+    }
+  ]
+}
